@@ -43,7 +43,7 @@ body[data-s="2"] #sky{height:250px}body[data-s="1"] #sky{height:clamp(340px,54vh
 #sky>svg{overflow:visible;position:absolute;inset:0;width:100%;height:100%}
 #sky *{transition:fill .6s,opacity .6s,stop-color .6s}
 #now{position:relative;max-width:960px;margin:auto;padding:18px 16px;text-shadow:0 2px 10px #1c1f4580}
-h1{font-size:32px;line-height:1.2;margin:0}
+#h:focus{outline:0}h1{font-size:32px;line-height:1.2;margin:0}
 #deg{font-size:clamp(76px,20vw,112px);font-weight:700;line-height:1.05}
 #cond{font-size:22px;font-weight:600;line-height:1.35;max-width:min(9.5em,42vw)}
 .bob{animation:bob 4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-10px)}}
@@ -53,11 +53,11 @@ h1{font-size:32px;line-height:1.2;margin:0}
 <nav id="top" aria-label="ขั้นตอน"><button data-g="1">ชื่อแฟน</button><button data-g="2">เจออะไรมา</button><button data-g="3">พยากรณ์</button></nav>
 <section id="sky"><svg viewBox="0 0 400 560" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
 <defs><linearGradient id="g" x2="0" y2="1"><stop offset="0" stop-color="var(--sky)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient></defs>
-<rect x="-900" width="2200" height="560" fill="url(#g)"/>
+<rect x="-4000" width="8400" height="560" fill="url(#g)"/>
 <g fill="#fff" opacity=".28"><ellipse cx="-160" cy="330" rx="150" ry="30"/><ellipse cx="60" cy="372" rx="110" ry="22"/><ellipse cx="560" cy="300" rx="170" ry="34"/><ellipse cx="350" cy="400" rx="120" ry="20"/></g>
 <g id="hero"></g>
-<path d="M-900 470q250-90 520-30t480 0t420-20t500 10t300-20V560H-900z" fill="var(--hill)"/>
-<path d="M-900 520q300-50 620-10t560-16t500 8t540-14V560H-900z" fill="var(--deep)"/>
+<path d="M-4000 470H-900q250-90 520-30t480 0t420-20t500 10t300-20H4400V560H-4000z" fill="var(--hill)"/>
+<path d="M-4000 520H-900q300-50 620-10t560-16t500 8t540-14H4400V560H-4000z" fill="var(--deep)"/>
 <g id="you"></g></svg>
 <div id="now"><h1 id="h" tabindex="-1">พยากรณ์อารมณ์แฟน</h1><p id="date"></p><div data-step="3"><div id="deg"></div><div id="cond"></div></div></div></section>
 <style>
